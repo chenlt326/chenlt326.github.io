@@ -6,7 +6,7 @@ author_profile: true
 ---
 **Dec 2026**
 
-* I gave an oral presentation titled “Detecting Urban Redevelopment Processes with Sentinel Observations and GeoAI” at the 2026 AGU Annual Meeting in San Francisco, California.
+* I gave an oral presentation titled “Detecting Urban Redevelopment Processes with Sentinel Observations and GeoAI” at the 2026 AGU Annual Meeting in San Francisco, CA.
 
 <div class="agu-photo-grid">
   <img src="/images/AGU26_Oral.png" alt="Oral presentation at AGU 2026">
@@ -15,31 +15,26 @@ author_profile: true
 
 <style>
 .agu-photo-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-wrap: nowrap;
   gap: 10px;
   max-width: 860px;
   margin: 10px auto 28px auto;
 }
 
 .agu-photo-grid img {
-  width: 100%;
+  width: calc((100% - 10px) / 2);
+  min-width: 0;
   height: auto;
   aspect-ratio: 7 / 5;
   object-fit: contain;
   display: block;
 }
-
-@media (max-width: 700px) {
-  .agu-photo-grid {
-    grid-template-columns: 1fr;
-  }
-}
 </style>
 
 **Sep 2026**
 
-* I presented our research titled “Who Is at Risk During Extreme Heat? Metric and Threshold Choices Matter” at the 2026 Northwest Preparedness and Resilience Conference, Seattle, WA.
+* I presented our research titled “Who Is at Risk During Extreme Heat? Metric and Threshold Choices Matter” at the 2026 Northwest Preparedness and Resilience Conference in Seattle, WA.
 
 **Jun 2026**
 
